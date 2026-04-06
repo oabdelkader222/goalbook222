@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: #0a0a0a;
+  color: #f1f1f1;
+  font-family: 'Inter', sans-serif;
+}
+
+[dir="rtl"] body, .rtl {
+  font-family: 'Cairo', sans-serif;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, hsl(145, 70%, 45%), hsl(160, 60%, 35%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(17, 17, 17, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+
+input, select, textarea {
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #f1f1f1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #16a34a;
+}
+
+select option {
+  background: #1a1a1a;
+}
